@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Buggu! 🎂</title>
+    <style>
+        /* Cute Aesthetic Background Gradient */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe5ec 0%, #ffc2d1 50%, #ffb3c6 100%);
+            color: #4a4a4a;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* Floating Hearts Container */
+        .hearts-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+            box-sizing: border-box;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Decorative Separation Hearts */
+        .page:not(:last-child)::after {
+            content: "💖 ✨ 🌸 ✨ 💖";
+            font-size: 1.5rem;
+            position: absolute;
+            bottom: -15px;
+            letter-spacing: 10px;
+            color: #ff4d6d;
+        }
+
+        /* Cute Card Design */
+        .content-card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: 0 10px 30px rgba(255, 77, 109, 0.2);
+            border: 2px solid #fff;
+            max-width: 600px;
+            margin: 15px;
+        }
+
+        h1 { 
+            color: #ff4d6d; 
+            font-size: 2.6rem; 
+            margin-bottom: 15px;
+        }
+        
+        p { 
+            font-size: 1.2rem; 
+            line-height: 1.7; 
+            color: #5c5c5c;
+        }
+        
+        /* Polaroid Photo Style */
+        .photo-container {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 25px;
+        }
+        .photo-box {
+            background: white;
+            padding: 15px 15px 25px 15px;
+            border-radius: 4px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transform: rotate(-3deg);
+            transition: transform 0.3s ease;
+        }
+        .photo-box:nth-child(even) {
+            transform: rotate(4deg);
+        }
+        .photo-box:hover {
+            transform: rotate(0deg) scale(1.05);
+        }
+        .photo-box img {
+            width: 230px;
+            height: 280px;
+            object-fit: cover;
+            border: 1px solid #eee;
+        }
+        .photo-box p {
+            margin: 15px 0 0 0;
+            font-weight: bold;
+            color: #ff4d6d;
+        }
+
+        /* Premium Buttons */
+        .btn {
+            background: linear-gradient(45deg, #ff4d6d, #ff758f);
+            color: white;
+            padding: 14px 35px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            margin-top: 25px;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+            display: inline-block;
+        }
+        
+        audio { 
+            margin-top: 25px; 
+            border-radius: 30px;
+            width: 100%;
+            max-width: 400px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hearts-bg" id="heartsContainer"></div>
+
+    <div class="page" id="page1">
+        <div class="content-card">
+            <h1>Happy Birthday Meri Jaan! 🎂✨</h1>
+            <p>Aaj tumhare Sona ki taraf se tumhare liye ek chota sa sacha aur pyaara sa surprise...</p>
+            
+            <p style="font-size: 1.1rem; color: #ff4d6d; font-weight: bold;">🎵 Pehle apna favourite gaana play karo, fir neeche jao: </p>
+            
+            <audio controls autoplay loop>
+                <source src="romantic.mp3" type="audio/mp3">
+                Your browser does not support the audio element.
+            </audio>
+            <br>
+            <a href="#page2" class="btn">Pooja, Scroll Down Karo 👇</a>
+        </div>
+    </div>
+
+    <div class="page" id="page2">
+        <div class="content-card" style="max-width: 800px;">
+            <h1>Hamari Pyaari Yaadein ❤️</h1>
+            <p>Mausam bhi haseen hai aur tumhara chehra bhi! Meri sabse pyaari Buggu ke liye ek choti si jhalak...</p>
+            
+            <div class="photo-container">
+                <div class="photo-box">
+                    <img src="sona.jpg" alt="Sona">
+                    <p>Tumhara Sona 😊</p>
+                </div>
+                <div class="photo-box">
+                    <img src="pooja.jpg" alt="Pooja">
+                    <p>Meri Birthday Girl 👑</p>
+                </div>
+            </div>
+            <br>
+            <a href="#page3" class="btn">Ek Aakhri Cheez Aur... 👇</a>
+        </div>
+    </div>
+
+    <div class="page" id="page3">
+        <div class="content-card">
+            <h1>Mera Ek Chota Vaada 🌸</h1>
+            <p>"Khwaab itne hain ki tumko rani bana du hakikat ki... Aaj life bhale hi us track par na ho, par mera ye dil aur meri ye jaan hamesha tumhare chehre par khilkhilati hasee dekhna chahti hai. Tum bas khush raho, tumhara har din tumhare birthday jaisa bana dunga!"</p>
+            
+            <div style="background: #fff0f3; padding: 15px; border-radius: 15px; margin-top: 25px; border: 1px dashed #ffb3c6;">
+                <h3 style="color: #ff4d6d; margin: 0 0 10px 0;">🎁 Aaj Ka Birthday Task:</h3>
+                <p style="font-size: 1.1rem; margin: 0;">mere buggu ko me bhot saara payar krta hu meri rani shahiba hai meri bachi 😊 </p>
+            </div>
+            
+            <a href="#page1" class="btn" style="background: #4a4a4a; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">Wapas Upar Jao ⬆️</a>
+        </div>
+    </div>
+
+    <script>
+        function createHeart() {
+            const container = document.getElementById('heartsContainer');
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'absolute';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.fontSize = (Math.random() * 20 + 10) + 'px';
+            heart.style.opacity = Math.random() * 0.6 + 0.4;
+            heart.style.transition = 'transform ' + (Math.random() * 3 + 3) + 's linear, opacity ' + (Math.random() * 3 + 3) + 's linear';
+            
+            container.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.style.transform = 'translateY(-105vh) translateX(' + (Math.random() * 60 - 30) + 'px)';
+                heart.style.opacity = '0';
+            }, 100);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
